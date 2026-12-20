@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MatchEdge</title>
+  <style>
+    :root {
+      --bg: #090d12;
+      --surface: #111822;
+      --border: #243244;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #34d399;
+      --link: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: #0d2e25;
+      border: 1px solid #10b981;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.25rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: #dbe4ef; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--link); }
+    .callout {
+      background: #182230;
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">MatchEdge • Android App</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 20, 2026<br />
+      <strong>Application:</strong> MatchEdge (<code>com.aistudio.matchedge.krmvqz</code>)<br />
+      <strong>Contact:</strong> <a href="mailto:fullfalkon@gmail.com">fullfalkon@gmail.com</a>
+    </p>
+
+    <p>
+      This Privacy Policy explains how <strong>MatchEdge</strong> (“we”, “our”, or “the App”) collects, uses,
+      stores, and protects information when you use our Android mobile application. MatchEdge is an
+      informational sports analytics, live standings, and odds-comparison tool. We do not offer real-money
+      gambling, wagering, or financial brokerage services.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li>
+        <strong>Optional Account Information (Google Sign-In):</strong> You can browse MatchEdge without creating
+        an account. If you choose to sign in with Google to sync your Portfolio, favorite teams, and Model Lab
+        weights across devices, Firebase Authentication receives your Google account display name, email address,
+        profile photo URL, and a unique Firebase User ID (UID).
+      </li>
+      <li>
+        <strong>User-Created App Data (Cloud Sync):</strong> When signed in, your tracked analytical picks,
+        parlay slips, favorite teams, model weights, odds format preference, and daily AI scouting quota count
+        are stored securely in Google Cloud Firestore under your user ID.
+      </li>
+      <li>
+        <strong>Local Device Preferences:</strong> Preferences such as selected language (English/Serbian),
+        odds display format (Decimal/American), pinned leagues, watched matches, simulated bankroll settings,
+        and local model accuracy history are stored locally on your device using Android SharedPreferences.
+      </li>
+      <li>
+        <strong>Advertising &amp; Device Identifiers (Google AdMob):</strong> MatchEdge displays ads via Google
+        Mobile Ads SDK (AdMob), including App Open, Interstitial, Native, and optional Rewarded Video ads.
+        Depending on your consent choices, Google and its advertising partners may collect your Android
+        Advertising ID (<code>AD_ID</code>), IP address, approximate location (derived from IP), device metadata,
+        ad interaction data, and crash/diagnostic metrics to serve, measure, and prevent fraud on ads.
+      </li>
+      <li>
+        <strong>App Integrity &amp; Security (Firebase App Check):</strong> We use Firebase App Check
+        (reCAPTCHA Enterprise) to verify that requests to AI scouting features originate from genuine instances
+        of MatchEdge and to protect against abuse.
+      </li>
+      <li>
+        <strong>No Precise GPS Location:</strong> MatchEdge does <strong>not</strong> request or collect your
+        device’s GPS or precise location. Stadium weather forecasts are fetched using public stadium coordinates
+        only.
+      </li>
+    </ul>
+
+    <h2>2. AI Context Scouting</h2>
+    <p>
+      When you tap <em>Run Gemini Context Analysis</em>, MatchEdge sends only public sports matchup context
+      (team names, public standings, injury lists, public news headlines, and stadium weather) to Google’s
+      Firebase AI Logic (Gemini API) to generate an analytical scouting summary. Personal account details are
+      never included in AI scouting prompts. Generated matchup summaries for public fixtures may be cached
+      temporarily in Firestore to reduce redundant processing.
+    </p>
+
+    <h2>3. Notifications</h2>
+    <p>
+      If you enable optional Match-Day Alerts inside the Leagues screen, Android will request the
+      <code>POST_NOTIFICATIONS</code> permission so the App can display local notifications for watched matches,
+      pre-game lineup checks, and +EV line shifts. You may disable notifications at any time in the App or
+      Android system settings.
+    </p>
+
+    <h2>4. Third-Party Services &amp; Data Providers</h2>
+    <p>MatchEdge relies on the following third-party services, each governed by its own privacy policy:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> (Google Sign-In &amp; Play Services)</li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a> (Authentication, Cloud Firestore, Firebase AI Logic, App Check)</li>
+      <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob &amp; Ads Privacy</a> (Advertising &amp; Google User Messaging Platform)</li>
+      <li>Public sports and weather data APIs (ESPN, TheSportsDB, 365Scores, Polymarket, Open-Meteo, MET Norway) used strictly to retrieve public sports schedules, standings, odds, and stadium weather.</li>
+    </ul>
+
+    <h2>5. GDPR, EEA, UK, Serbia &amp; Ad Privacy Choices</h2>
+    <p>
+      For users in the European Economic Area (EEA), the United Kingdom, Switzerland, Serbia, and applicable
+      jurisdictions, MatchEdge uses Google’s User Messaging Platform (UMP) to request your consent before
+      initializing personalized advertising.
+    </p>
+    <ul>
+      <li>You can update or withdraw your ad consent at any time inside the App under <strong>Model Lab → Manage Ad Privacy &amp; Consent</strong> (when applicable in your region).</li>
+      <li>You can also reset or delete your Android Advertising ID at any time via Android <strong>Settings → Privacy → Ads</strong>.</li>
+      <li>Under GDPR and similar data protection laws, you have the right to access, correct, export, or request deletion of your personal data.</li>
+    </ul>
+
+    <h2>6. Data Security &amp; Retention</h2>
+    <p>
+      All data transmitted between MatchEdge, Firebase, and third-party APIs is encrypted in transit using
+      HTTPS/TLS. Cloud Firestore enforces strict per-user access rules so only your authenticated account can
+      read or write your private portfolio and preferences. We retain your cloud account data only as long as
+      your account remains active or until you request deletion.
+    </p>
+
+    <h2>7. Account &amp; Data Deletion</h2>
+    <div class="callout">
+      <strong>How to Request Deletion of Your Account &amp; Cloud Data:</strong><br />
+      Email <a href="mailto:fullfalkon@gmail.com?subject=MatchEdge%20Account%20Deletion%20Request">fullfalkon@gmail.com</a>
+      from the Google email address you used to sign in, with the subject line
+      <strong>“MatchEdge Account Deletion Request”</strong>.
+      We will permanently delete your Firebase Authentication record and all associated Cloud Firestore data
+      (tracked picks, parlays, favorites, model settings, and quota records) within <strong>30 days</strong>
+      and confirm completion by email.
+    </div>
+    <p>
+      You can delete individual tracked picks inside the <strong>Portfolio</strong> tab at any time, or wipe all
+      local on-device preferences by clearing app storage or uninstalling MatchEdge.
+    </p>
+
+    <h2>8. Audience &amp; Children’s Privacy</h2>
+    <p>
+      MatchEdge is intended for an adult audience (<strong>18+</strong>) interested in sports statistics and
+      odds analytics. We do not knowingly collect personal information from children under 13 (or the
+      applicable digital age of consent in your country). If you believe a child has provided personal data to
+      us, please contact <a href="mailto:fullfalkon@gmail.com">fullfalkon@gmail.com</a> for prompt removal.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy periodically to reflect app updates or legal requirements. Any changes
+      will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or your data rights, contact us at:
+      <a href="mailto:fullfalkon@gmail.com">fullfalkon@gmail.com</a>.
+    </p>
+
+    <footer>
+      © 2026 MatchEdge. Informational sports analytics only — no real-money wagering.
+    </footer>
+  </main>
+</body>
+</html>
